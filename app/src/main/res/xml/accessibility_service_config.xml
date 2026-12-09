@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service android:description="@string/accessibility_service_description" android:summary="@string/accessibility_service_summary" android:accessibilityEventTypes="typeWindowStateChanged|typeNotificationStateChanged|typeWindowContentChanged" android:packageNames="com.apbl.merchant,com.google.android.apps.nbu.paisa.merchant" android:accessibilityFeedbackType="feedbackGeneric" android:notificationTimeout="100" android:accessibilityFlags="flagReportViewIds|flagRetrieveInteractiveWindows" android:canRetrieveWindowContent="true" android:canPerformGestures="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />
